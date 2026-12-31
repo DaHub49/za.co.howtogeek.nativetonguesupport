@@ -81,5 +81,5 @@ We may update this Privacy Policy from time to time if the App's features change
 
 If you have any questions about this Privacy Policy, please contact:
 
-- **Developer:** Dylan Martin
+- **Developer:** how2geek.co.za
 - **Email:** thecoffeedude49@gmail.com
